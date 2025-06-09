@@ -11,7 +11,7 @@ Esta interfaz web permite registrar, visualizar, editar y eliminar equipos infor
 * Aula
 
 ## Lista de Equipos Registrados
-### Muestra una tabla con los siguientes campos:
+### Tabla con los siguientes campos:
 * ID
 * N° Serie
 * RAM
@@ -20,7 +20,7 @@ Esta interfaz web permite registrar, visualizar, editar y eliminar equipos infor
 * Estado (SSD/HDD)
 * Aula
 
-### Cada fila tiene opciones para
-* Editar los datos del equipo
-* Borrar el equipo del registro
+### Cada fila tiene estas dos opciones:
+* Editar  -> los datos del equipo
+* Borrar  -> el equipo del registro
 
